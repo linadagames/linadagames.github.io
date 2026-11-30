@@ -22,6 +22,9 @@
     'store.soon': 'Çok yakında',
     'store.appstore': 'App Store’da',
     'store.get': 'HEMEN İNDİRİN',
+    'name.wiggly': 'Kıvrık Kertenkeleler',
+    'name.boltpop': 'Vidala!',
+    'name.mindmath': 'Kafa Hesabı: Matematik Bulmaca',
     'title.games': 'Oyunlar · Linada Games',
     'title.privacy': 'Gizlilik Politikası · Linada Games'
   };

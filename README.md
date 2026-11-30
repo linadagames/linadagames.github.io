@@ -9,4 +9,4 @@ Website for Linada Games: https://linadagames.github.io
 - `app-ads.txt` – AdMob authorized sellers
 - `play/` – web version removed; redirects to the game page
 
-Games on the site: Timber Gates, Bus Depot Puzzle, Marble Twist, Bolt Pop!, Color Gate Puzzle, Colorbus, Numblitz, Mind Math.
+Games on the site: Timber Gates, Bus Depot Puzzle, Marble Twist, Bolt Pop!, Color Gate Puzzle, Colorbus, Numblitz, Mind Math, Wiggly Lizards.
