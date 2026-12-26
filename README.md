@@ -1,6 +1,6 @@
 # Linada Games
 
-Website for Linada Games: https://linadagames.github.io
+Website for Linada Games: https://linadagames.web.app (Firebase Hosting, deployed by `.github/workflows/firebase-hosting.yml` on every push to `main`; also served at https://linadagames.github.io)
 
 - `index.html` – studio home page
 - `games/` – games list with Google Play / App Store links; `games/<game>/privacy.html` holds each game's privacy policy (English + Turkish)
