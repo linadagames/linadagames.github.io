@@ -1,3 +1,14 @@
 {
-  "projects": { "default": "linadagames0" }
+  "projects": {
+    "default": "linadagames0"
+  },
+  "targets": {
+    "linadagames0": {
+      "hosting": {
+        "web": [
+          "linadagames"
+        ]
+      }
+    }
+  }
 }
