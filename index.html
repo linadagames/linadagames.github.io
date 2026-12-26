@@ -18,162 +18,160 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://linadagames.web.app/linada-games-logo-512.png">
 <link rel="apple-touch-icon" href="linada-games-logo-512.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Nunito:wght@600;800&display=swap">
-<link rel="stylesheet" href="style.css?v=12">
-<script src="i18n.js?v=6" defer></script>
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
+<link rel="stylesheet" href="style.css?v=20">
+<script src="i18n.js?v=10" defer></script>
 <script type="module" src="analytics.js"></script>
 </head>
 <body>
 <header class="site-header">
   <div class="wrap">
     <a class="logo" href="./"><img src="icon-192.png?v=3" alt=""><span>Linada Games</span></a>
-    <nav class="nav"><a href="./" aria-current="page" data-i18n="nav.home">Home</a><a href="games/" data-i18n="nav.games">Games</a><a href="privacy.html" data-i18n="nav.privacy">Privacy</a></nav>
+    <nav class="nav"><a href="games/" data-i18n="nav.games">Games</a><a href="privacy.html" data-i18n="nav.privacy">Privacy</a></nav>
   </div>
 </header>
-<main>
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <h1 data-i18n="hero.title">Games for <span>every moment.</span></h1>
-      <p data-i18n="hero.text">Linada Games is an independent mobile game studio. From relaxing puzzles to fast arcade runs,
-         we make games that are easy to pick up and hard to put down.</p>
-      <div class="hero-tags"><span data-i18n="genre.puzzle">Puzzle</span><span data-i18n="genre.arcade">Arcade</span><span data-i18n="tag.free">Free to play</span></div>
-    </div>
-    <div class="hero-icons" aria-hidden="true">
-      <img src="icon-512.png?v=5" alt="" loading="lazy">
-      <img src="bus-depot-icon-512.png?v=5" alt="" loading="lazy">
-      <img src="marble-twist-icon-512.png?v=5" alt="" loading="lazy">
-      <img src="bolt-pop-icon-512.png?v=5" alt="" loading="lazy">
-      <img src="color-gate-icon-512.png?v=5" alt="" loading="lazy">
-      <img src="colorbus-icon-512.png?v=6" alt="" loading="lazy">
-      <img src="numblitz-icon-512.png?v=5" alt="" loading="lazy">
-      <img src="mind-math-icon-512.png?v=5" alt="" loading="lazy">
-      <img src="wiggly-lizards-icon-512.png?v=5" alt="" loading="lazy">
-      <img src="match-royal-icon-512.png?v=5" alt="" loading="lazy">
-    </div>
+<main class="wrap">
+<div class="hero">
+  <h1 data-i18n="hero.title">Games for <span>every moment.</span></h1>
+  <p data-i18n="hero.text">Linada Games is an independent mobile game studio. From relaxing puzzles to fast arcade runs, we make games that are easy to pick up and hard to put down.</p>
+  <div class="hero-tags"><span data-i18n="genre.puzzle">Puzzle</span><span data-i18n="genre.arcade">Arcade</span><span data-i18n="tag.free">Free to play</span></div>
+</div>
+<div class="apps" id="games">
+<article class="app" data-genre="puzzle">
+  <div class="stage" style="background:linear-gradient(160deg,#f7a23b,#c8562a)"><img src="img/shots/timber-gates-2.jpg" alt="Timber Gates: Wood Jam screenshot" width="500" height="889"><img src="img/shots/timber-gates-1.jpg" alt="Timber Gates: Wood Jam screenshot" width="500" height="889"><img src="img/shots/timber-gates-3.jpg" alt="Timber Gates: Wood Jam screenshot" width="500" height="889"></div>
+  <div class="body">
+    <img class="icon" src="icon-512.png?v=6" alt="" width="68" height="68" loading="lazy">
+    <h2>Timber Gates: Wood Jam</h2>
+    <div class="tag" data-i18n="tag.timber-gates">Wood block puzzle</div>
+    <p data-i18n="desc.timber-gates">Slide wooden blocks out through the gate of their own color. Clear the board before the clock runs out.</p>
+    <ul class="chips"><li data-i18n="chip.timber-gates.0">500 puzzles</li><li data-i18n="chip.timber-gates.1">14 languages</li><li data-i18n="chip.timber-gates.2">Free to play</li></ul>
+    <div class="stores"><a class="store" href="https://apps.apple.com/app/timber-gates-wood-jam/id6846839411" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.download">Download on the</small><b>App Store</b></span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.timbergates" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a></div>
+    <div class="links"><a href="games/timber-gates/privacy.html" data-i18n="link.privacy">Privacy policy</a></div>
   </div>
-</section>
-<section class="section">
-  <div class="wrap">
-    <div class="section-title"><div><h2 data-i18n="home.games">Our games</h2><p data-i18n="home.gamesText">Puzzle and arcade games, free on Google Play and the App Store.</p></div><a class="btn" href="games/" data-i18n="home.allGames">All games</a></div>
-    <div class="grid">
-      <article class="game" data-genre="puzzle" tabindex="0">
-        <p class="game-genre" data-i18n="genre.puzzle">Puzzle</p>
-        <h3>Timber Gates: Wood Jam</h3>
-        <div class="game-icon" style="--glow: 255, 156, 60">
-          <img class="icon" src="icon-512.png?v=5" alt="Timber Gates: Wood Jam icon" loading="lazy">
-          <div class="stores">
-            <a class="store" href="https://apps.apple.com/app/timber-gates-wood-jam/id6846839411" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.download">Download on the</small><b>App Store</b></span></a>
-            <a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.timbergates" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a>
-          </div>
-        </div>
-      </article>
-      <article class="game" data-genre="puzzle" tabindex="0">
-        <p class="game-genre" data-i18n="genre.puzzle">Puzzle</p>
-        <h3>Bus Depot Puzzle</h3>
-        <div class="game-icon" style="--glow: 130, 214, 90">
-          <img class="icon" src="bus-depot-icon-512.png?v=5" alt="Bus Depot Puzzle icon" loading="lazy">
-          <div class="stores">
-            <a class="store" href="https://apps.apple.com/app/bus-depot-puzzle/id6846842076" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.download">Download on the</small><b>App Store</b></span></a>
-            <a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.busdepotpuzzle" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a>
-          </div>
-        </div>
-      </article>
-      <article class="game" data-genre="puzzle" tabindex="0">
-        <p class="game-genre" data-i18n="genre.puzzle">Puzzle</p>
-        <h3>Marble Twist</h3>
-        <div class="game-icon" style="--glow: 170, 130, 240">
-          <img class="icon" src="marble-twist-icon-512.png?v=5" alt="Marble Twist icon" loading="lazy">
-          <div class="stores">
-            <a class="store" href="https://apps.apple.com/app/marble-twist-pipe-puzzle/id6846840322" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.download">Download on the</small><b>App Store</b></span></a>
-            <a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.marbletwistgame" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a>
-          </div>
-        </div>
-      </article>
-      <article class="game" data-genre="puzzle" tabindex="0">
-        <p class="game-genre" data-i18n="genre.puzzle">Puzzle</p>
-        <h3 data-i18n="name.boltpop">Bolt Pop!</h3>
-        <div class="game-icon" style="--glow: 70, 140, 240">
-          <img class="icon" src="bolt-pop-icon-512.png?v=5" alt="Bolt Pop! icon" loading="lazy">
-          <div class="stores">
-            <span class="store disabled" title="Coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.soon">Coming soon on the</small><b data-i18n="store.appstore">App Store</b></span></span>
-            <a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.boltboxpuzzle" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a>
-          </div>
-        </div>
-      </article>
-      <article class="game" data-genre="puzzle" tabindex="0">
-        <p class="game-genre" data-i18n="genre.puzzle">Puzzle</p>
-        <h3>Color Gate Puzzle: Block Slide</h3>
-        <div class="game-icon" style="--glow: 110, 90, 230">
-          <img class="icon" src="color-gate-icon-512.png?v=5" alt="Color Gate Puzzle: Block Slide icon" loading="lazy">
-          <div class="stores">
-            <a class="store" href="https://apps.apple.com/app/color-gate-puzzle-block-slide/id6846831398" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.download">Download on the</small><b>App Store</b></span></a>
-            <a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.colorgatepuzzle" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a>
-          </div>
-        </div>
-      </article>
-      <article class="game" data-genre="puzzle" tabindex="0">
-        <p class="game-genre" data-i18n="genre.puzzle">Puzzle</p>
-        <h3>Colorbus: Bus Jam Puzzle</h3>
-        <div class="game-icon" style="--glow: 236, 90, 160">
-          <img class="icon" src="colorbus-icon-512.png?v=6" alt="Colorbus: Bus Jam Puzzle icon" loading="lazy">
-          <div class="stores">
-            <a class="store" href="https://apps.apple.com/app/colorbus-bus-jam-puzzle/id6847305466" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.download">Download on the</small><b>App Store</b></span></a>
-            <a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.colorbusparkingjam" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a>
-          </div>
-        </div>
-      </article>
-      <article class="game" data-genre="arcade" tabindex="0">
-        <p class="game-genre" data-i18n="genre.arcade">Arcade</p>
-        <h3>Numblitz</h3>
-        <div class="game-icon" style="--glow: 60, 150, 245">
-          <img class="icon" src="numblitz-icon-512.png?v=5" alt="Numblitz icon" loading="lazy">
-          <div class="stores">
-            <span class="store disabled" title="Coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.soon">Coming soon on the</small><b data-i18n="store.appstore">App Store</b></span></span>
-            <a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.numblitz" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a>
-          </div>
-        </div>
-      </article>
-      <article class="game" data-genre="puzzle" tabindex="0">
-        <p class="game-genre" data-i18n="genre.puzzle">Puzzle</p>
-        <h3 data-i18n="name.mindmath">Mind Math: Cross Number Puzzle</h3>
-        <div class="game-icon" style="--glow: 95, 90, 240">
-          <img class="icon" src="mind-math-icon-512.png?v=5" alt="Mind Math: Cross Number Puzzle icon" loading="lazy">
-          <div class="stores">
-            <a class="store" href="https://apps.apple.com/app/mind-math-cross-number-puzzle/id6846839740" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.download">Download on the</small><b>App Store</b></span></a>
-            <a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.mindmath" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a>
-          </div>
-        </div>
-      </article>
-      <article class="game" data-genre="puzzle" tabindex="0">
-        <p class="game-genre" data-i18n="genre.puzzle">Puzzle</p>
-        <h3 data-i18n="name.wiggly">Wiggly Lizards</h3>
-        <div class="game-icon" style="--glow: 255, 150, 50">
-          <img class="icon" src="wiggly-lizards-icon-512.png?v=5" alt="Wiggly Lizards icon" loading="lazy">
-          <div class="stores">
-            <a class="store" href="https://apps.apple.com/app/wiggly-lizards/id6841650349" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.download">Download on the</small><b>App Store</b></span></a>
-            <a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.wigglylizards" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a>
-          </div>
-        </div>
-      </article>
-      <article class="game" data-genre="puzzle" tabindex="0">
-        <p class="game-genre" data-i18n="genre.puzzle">Puzzle</p>
-        <h3>Crown Blast: Gem Puzzle</h3>
-        <div class="game-icon" style="--glow: 60, 115, 235">
-          <img class="icon" src="match-royal-icon-512.png?v=5" alt="Crown Blast: Gem Puzzle icon" loading="lazy">
-          <div class="stores">
-            <span class="store disabled" title="Coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.soon">Coming soon on the</small><b data-i18n="store.appstore">App Store</b></span></span>
-          </div>
-        </div>
-      </article>
-    </div>
+</article>
+<article class="app" data-genre="puzzle">
+  <div class="stage" style="background:linear-gradient(160deg,#8fd65f,#2f8f43)"><img src="img/shots/bus-depot-puzzle-2.jpg" alt="Bus Depot Puzzle screenshot" width="500" height="889"><img src="img/shots/bus-depot-puzzle-1.jpg" alt="Bus Depot Puzzle screenshot" width="500" height="889"><img src="img/shots/bus-depot-puzzle-3.jpg" alt="Bus Depot Puzzle screenshot" width="500" height="889"></div>
+  <div class="body">
+    <img class="icon" src="bus-depot-icon-512.png?v=6" alt="" width="68" height="68" loading="lazy">
+    <h2>Bus Depot Puzzle</h2>
+    <div class="tag" data-i18n="tag.bus-depot-puzzle">Bus jam puzzle</div>
+    <p data-i18n="desc.bus-depot-puzzle">Clear the jammed depot and send every passenger off on a bus of their color.</p>
+    <ul class="chips"><li data-i18n="chip.bus-depot-puzzle.0">450 levels</li><li data-i18n="chip.bus-depot-puzzle.1">14 languages</li><li data-i18n="chip.bus-depot-puzzle.2">Plays offline</li></ul>
+    <div class="stores"><a class="store" href="https://apps.apple.com/app/bus-depot-puzzle/id6846842076" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.download">Download on the</small><b>App Store</b></span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.busdepotpuzzle" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a></div>
+    <div class="links"><a href="games/bus-depot-puzzle/privacy.html" data-i18n="link.privacy">Privacy policy</a></div>
   </div>
+</article>
+<article class="app" data-genre="puzzle">
+  <div class="stage" style="background:linear-gradient(160deg,#b79cff,#6a4fd6)"><img src="img/shots/marble-twist-2.jpg" alt="Marble Twist screenshot" width="500" height="889" loading="lazy"><img src="img/shots/marble-twist-1.jpg" alt="Marble Twist screenshot" width="500" height="889" loading="lazy"><img src="img/shots/marble-twist-3.jpg" alt="Marble Twist screenshot" width="500" height="889" loading="lazy"></div>
+  <div class="body">
+    <img class="icon" src="marble-twist-icon-512.png?v=6" alt="" width="68" height="68" loading="lazy">
+    <h2>Marble Twist</h2>
+    <div class="tag" data-i18n="tag.marble-twist">Pipe puzzle</div>
+    <p data-i18n="desc.marble-twist">Twist the pipes and guide every marble into the box of its own color.</p>
+    <ul class="chips"><li data-i18n="chip.marble-twist.0">2000 levels</li><li data-i18n="chip.marble-twist.1">Daily tasks</li><li data-i18n="chip.marble-twist.2">Boosters</li></ul>
+    <div class="stores"><a class="store" href="https://apps.apple.com/app/marble-twist-pipe-puzzle/id6846840322" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.download">Download on the</small><b>App Store</b></span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.marbletwistgame" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a></div>
+    <div class="links"><a href="games/marble-twist/privacy.html" data-i18n="link.privacy">Privacy policy</a></div>
+  </div>
+</article>
+<article class="app" data-genre="puzzle">
+  <div class="stage" style="background:linear-gradient(160deg,#6fb0ff,#2f62d9)"><img src="img/shots/bolt-pop-2.jpg" alt="Bolt Pop! screenshot" width="500" height="889" loading="lazy"><img src="img/shots/bolt-pop-1.jpg" alt="Bolt Pop! screenshot" width="500" height="889" loading="lazy"><img src="img/shots/bolt-pop-3.jpg" alt="Bolt Pop! screenshot" width="500" height="889" loading="lazy"></div>
+  <div class="body">
+    <img class="icon" src="bolt-pop-icon-512.png?v=6" alt="" width="68" height="68" loading="lazy">
+    <h2 data-i18n="name.boltpop">Bolt Pop!</h2>
+    <div class="tag" data-i18n="tag.bolt-pop">Screw puzzle</div>
+    <p data-i18n="desc.bolt-pop">Unscrew the bolts, drop the plates and fill each box with bolts of its color.</p>
+    <ul class="chips"><li data-i18n="chip.bolt-pop.0">2000 levels</li><li data-i18n="chip.bolt-pop.1">39 pictures</li><li data-i18n="chip.bolt-pop.2">6 boosters</li></ul>
+    <div class="stores"><span class="store disabled" title="Coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.soon">Coming soon on the</small><b data-i18n="store.appstore">App Store</b></span></span><a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.boltboxpuzzle" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a></div>
+    <div class="links"><a href="games/bolt-pop/privacy.html" data-i18n="link.privacy">Privacy policy</a></div>
+  </div>
+</article>
+<article class="app" data-genre="puzzle">
+  <div class="stage" style="background:linear-gradient(160deg,#4b3fb8,#1f1a5c)"><img src="img/shots/color-gate-puzzle-2.jpg" alt="Color Gate Puzzle: Block Slide screenshot" width="500" height="889" loading="lazy"><img src="img/shots/color-gate-puzzle-1.jpg" alt="Color Gate Puzzle: Block Slide screenshot" width="500" height="889" loading="lazy"><img src="img/shots/color-gate-puzzle-3.jpg" alt="Color Gate Puzzle: Block Slide screenshot" width="500" height="889" loading="lazy"></div>
+  <div class="body">
+    <img class="icon" src="color-gate-icon-512.png?v=6" alt="" width="68" height="68" loading="lazy">
+    <h2>Color Gate Puzzle: Block Slide</h2>
+    <div class="tag" data-i18n="tag.color-gate-puzzle">Block slide</div>
+    <p data-i18n="desc.color-gate-puzzle">Slide colorful blocks to the gates of the same color and clear the board.</p>
+    <ul class="chips"><li data-i18n="chip.color-gate-puzzle.0">2000 levels</li><li data-i18n="chip.color-gate-puzzle.1">Hard level every 10</li><li data-i18n="chip.color-gate-puzzle.2">Plays offline</li></ul>
+    <div class="stores"><span class="store disabled" title="Coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.soon">Coming soon on the</small><b data-i18n="store.appstore">App Store</b></span></span><a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.colorgatepuzzle" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a></div>
+    <div class="links"><a href="games/color-gate-puzzle/privacy.html" data-i18n="link.privacy">Privacy policy</a></div>
+  </div>
+</article>
+<article class="app" data-genre="puzzle">
+  <div class="stage" style="background:linear-gradient(160deg,#5aa0ff,#3b3fd0)"><img src="img/shots/colorbus-2.jpg" alt="Colorbus: Bus Jam Puzzle screenshot" width="500" height="889" loading="lazy"><img src="img/shots/colorbus-1.jpg" alt="Colorbus: Bus Jam Puzzle screenshot" width="500" height="889" loading="lazy"><img src="img/shots/colorbus-3.jpg" alt="Colorbus: Bus Jam Puzzle screenshot" width="500" height="889" loading="lazy"></div>
+  <div class="body">
+    <img class="icon" src="colorbus-icon-512.png?v=6" alt="" width="68" height="68" loading="lazy">
+    <h2>Colorbus: Bus Jam Puzzle</h2>
+    <div class="tag" data-i18n="tag.colorbus">3D parking puzzle</div>
+    <p data-i18n="desc.colorbus">Steer each bus out of the jam and fill it with passengers of its color.</p>
+    <ul class="chips"><li data-i18n="chip.colorbus.0">3D puzzle</li><li data-i18n="chip.colorbus.1">New twist every level</li><li data-i18n="chip.colorbus.2">No account needed</li></ul>
+    <div class="stores"><a class="store" href="https://apps.apple.com/app/colorbus-bus-jam-puzzle/id6847305466" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.download">Download on the</small><b>App Store</b></span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.colorbusparkingjam" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a></div>
+    <div class="links"><a href="games/colorbus/privacy.html" data-i18n="link.privacy">Privacy policy</a></div>
+  </div>
+</article>
+<article class="app" data-genre="arcade">
+  <div class="stage" style="background:linear-gradient(160deg,#7cc8ff,#2c74e0)"><img src="img/shots/numblitz-2.jpg" alt="Numblitz screenshot" width="500" height="889" loading="lazy"><img src="img/shots/numblitz-1.jpg" alt="Numblitz screenshot" width="500" height="889" loading="lazy"><img src="img/shots/numblitz-3.jpg" alt="Numblitz screenshot" width="500" height="889" loading="lazy"></div>
+  <div class="body">
+    <img class="icon" src="numblitz-icon-512.png?v=6" alt="" width="68" height="68" loading="lazy">
+    <h2>Numblitz</h2>
+    <div class="tag" data-i18n="tag.numblitz">Number runner</div>
+    <p data-i18n="desc.numblitz">Run, pick the best gates and grow your number to beat bigger rivals.</p>
+    <ul class="chips"><li data-i18n="chip.numblitz.0">2000 levels</li><li data-i18n="chip.numblitz.1">3 boosters</li><li data-i18n="chip.numblitz.2">New theme every 10 levels</li></ul>
+    <div class="stores"><span class="store disabled" title="Coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.soon">Coming soon on the</small><b data-i18n="store.appstore">App Store</b></span></span><a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.numblitz" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a></div>
+    <div class="links"><a href="games/numblitz/privacy.html" data-i18n="link.privacy">Privacy policy</a></div>
+  </div>
+</article>
+<article class="app" data-genre="puzzle">
+  <div class="stage" style="background:linear-gradient(160deg,#6b6cff,#3a2fc4)"><img src="img/shots/mind-math-2.jpg" alt="Mind Math: Cross Number Puzzle screenshot" width="500" height="889" loading="lazy"><img src="img/shots/mind-math-1.jpg" alt="Mind Math: Cross Number Puzzle screenshot" width="500" height="889" loading="lazy"><img src="img/shots/mind-math-3.jpg" alt="Mind Math: Cross Number Puzzle screenshot" width="500" height="889" loading="lazy"></div>
+  <div class="body">
+    <img class="icon" src="mind-math-icon-512.png?v=6" alt="" width="68" height="68" loading="lazy">
+    <h2 data-i18n="name.mindmath">Mind Math: Cross Number Puzzle</h2>
+    <div class="tag" data-i18n="tag.mind-math">Math puzzle</div>
+    <p data-i18n="desc.mind-math">Solve cross number puzzles with addition, subtraction, multiplication and division.</p>
+    <ul class="chips"><li data-i18n="chip.mind-math.0">1500 levels</li><li data-i18n="chip.mind-math.1">Daily puzzle</li><li data-i18n="chip.mind-math.2">Dark mode</li></ul>
+    <div class="stores"><a class="store" href="https://apps.apple.com/app/mind-math-cross-number-puzzle/id6846839740" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.download">Download on the</small><b>App Store</b></span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.mindmath" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a></div>
+    <div class="links"><a href="games/mind-math/privacy.html" data-i18n="link.privacy">Privacy policy</a></div>
+  </div>
+</article>
+<article class="app" data-genre="puzzle">
+  <div class="stage" style="background:linear-gradient(160deg,#ffb547,#e2662a)"><img src="img/shots/wiggly-lizards-2.jpg" alt="Wiggly Lizards screenshot" width="500" height="889" loading="lazy"><img src="img/shots/wiggly-lizards-1.jpg" alt="Wiggly Lizards screenshot" width="500" height="889" loading="lazy"><img src="img/shots/wiggly-lizards-3.jpg" alt="Wiggly Lizards screenshot" width="500" height="889" loading="lazy"></div>
+  <div class="body">
+    <img class="icon" src="wiggly-lizards-icon-512.png?v=6" alt="" width="68" height="68" loading="lazy">
+    <h2 data-i18n="name.wiggly">Wiggly Lizards</h2>
+    <div class="tag" data-i18n="tag.wiggly-lizards">Lizard puzzle</div>
+    <p data-i18n="desc.wiggly-lizards">Drag colorful lizards home to the nest of their own color before time runs out.</p>
+    <ul class="chips"><li data-i18n="chip.wiggly-lizards.0">2000 levels</li><li data-i18n="chip.wiggly-lizards.1">20 worlds</li><li data-i18n="chip.wiggly-lizards.2">Daily puzzle</li></ul>
+    <div class="stores"><a class="store" href="https://apps.apple.com/app/wiggly-lizards/id6841650349" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.download">Download on the</small><b>App Store</b></span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.linadagames.wigglylizards" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 2.5 14.2 12 4 21.5c-.4-.2-.7-.7-.7-1.2V3.7c0-.5.3-1 .7-1.2z"/><path fill="#fbbf24" d="m17.6 8.8-3.4 3.2 3.4 3.2 3.4-1.9c1-.6 1-2 0-2.6z"/><path fill="#60a5fa" d="M4 2.5c.4-.2.9-.2 1.4.1l12.2 6.2-3.4 3.2z"/><path fill="#f87171" d="M4 21.5 14.2 12l3.4 3.2-12.2 6.2c-.5.3-1 .3-1.4.1z"/></svg><span><small data-i18n="store.get">GET IT ON</small><b>Google Play</b></span></a></div>
+    <div class="links"><a href="games/wiggly-lizards/privacy.html" data-i18n="link.privacy">Privacy policy</a></div>
+  </div>
+</article>
+<article class="app" data-genre="puzzle">
+  <div class="stage solo" style="background:linear-gradient(160deg,#4f8cff,#1c3a9e)"><img src="match-royal-icon-512.png?v=6" alt="" width="512" height="512"></div>
+  <div class="body">
+    <img class="icon" src="match-royal-icon-512.png?v=6" alt="" width="68" height="68" loading="lazy">
+    <h2>Crown Blast: Gem Puzzle</h2>
+    <div class="tag" data-i18n="tag.match-royal">Match-3 puzzle</div>
+    <p data-i18n="desc.match-royal">Match gems, blast through levels and help the king build his castles.</p>
+    <ul class="chips"><li data-i18n="chip.match-royal.0">10 castles</li><li data-i18n="chip.match-royal.1">Rescue levels</li><li data-i18n="chip.match-royal.2">16 languages</li></ul>
+    <div class="stores"><span class="store disabled" title="Coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small data-i18n="store.soon">Coming soon on the</small><b data-i18n="store.appstore">App Store</b></span></span></div>
+    <div class="links"><a href="games/match-royal/privacy.html" data-i18n="link.privacy">Privacy policy</a></div>
+  </div>
+</article>
+</div>
+<section class="about">
+  <h2 data-i18n="about.title">About the studio</h2>
+  <p data-i18n="about.text">Linada Games is a small independent mobile game studio. We make calm, satisfying games that fit into a few minutes of your day, and we read every message.</p>
+  <a class="contact" href="mailto:linadagames@gmail.com" data-i18n="about.contact">Write to us</a>
 </section>
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <div>© 2026 Linada Games · <a href="mailto:linadagames@gmail.com">linadagames@gmail.com</a></div>
-    <nav><a href="games/" data-i18n="footer.games">Games</a><a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a><a href="app-ads.txt">app-ads.txt</a></nav>
+    <div class="foot-cols">
+      <div><strong>Linada Games</strong><a href="mailto:linadagames@gmail.com">linadagames@gmail.com</a></div>
+      <nav><a href="games/" data-i18n="footer.games">Games</a><a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a><a href="app-ads.txt">app-ads.txt</a></nav>
+      <nav aria-label="Privacy policies"><a href="games/timber-gates/privacy.html">Timber Gates: Wood Jam</a><a href="games/bus-depot-puzzle/privacy.html">Bus Depot Puzzle</a><a href="games/marble-twist/privacy.html">Marble Twist</a><a href="games/bolt-pop/privacy.html">Bolt Pop!</a><a href="games/color-gate-puzzle/privacy.html">Color Gate Puzzle: Block Slide</a><a href="games/colorbus/privacy.html">Colorbus: Bus Jam Puzzle</a><a href="games/numblitz/privacy.html">Numblitz</a><a href="games/mind-math/privacy.html">Mind Math: Cross Number Puzzle</a><a href="games/wiggly-lizards/privacy.html">Wiggly Lizards</a><a href="games/match-royal/privacy.html">Crown Blast: Gem Puzzle</a></nav>
+    </div>
+    <div class="copy">© 2026 Linada Games<br><span data-i18n="footer.tm">Apple and App Store are trademarks of Apple Inc. Google Play is a trademark of Google LLC.</span></div>
   </div>
 </footer>
 </body>
